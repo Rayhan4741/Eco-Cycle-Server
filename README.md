@@ -13,3 +13,10 @@ Smart Waste Collection & Recycling Platform — Express.js + TypeScript + MongoDB 
 2. Run `npm install`.
 3. Run `npm run seed` to create initial Admin, Operator, Customer, categories, and areas.
 4. Run `npm run dev`.
+
+## Scripts
+- `npm run dev` — development server
+- `npm run build` — compile TypeScript
+- `npm start` — run compiled production server
+- `npm run seed` — idempotent seed
+- `npm run test:e2e` — run 17-suite E2E tests
