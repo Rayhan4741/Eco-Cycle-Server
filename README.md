@@ -20,3 +20,6 @@ Smart Waste Collection & Recycling Platform — Express.js + TypeScript + MongoDB 
 - `npm start` — run compiled production server
 - `npm run seed` — idempotent seed
 - `npm run test:e2e` — run 17-suite E2E tests
+
+## Deployment
+Deploy to Render or Railway with build command `npm install && npm run build` and start command `npm start`.
