@@ -7,3 +7,9 @@ Smart Waste Collection & Recycling Platform — Express.js + TypeScript + MongoDB 
 - MongoDB + Mongoose 8
 - Better Auth + MongoDB Adapter + JWT (JWKS via jose)
 - SSLCommerz Sandbox, Google Gemini AI, Cloudinary, Zod
+
+## Setup
+1. Copy `.env.example` to `.env` and fill in your credentials.
+2. Run `npm install`.
+3. Run `npm run seed` to create initial Admin, Operator, Customer, categories, and areas.
+4. Run `npm run dev`.
