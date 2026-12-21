@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment variables (NEVER commit actual secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
